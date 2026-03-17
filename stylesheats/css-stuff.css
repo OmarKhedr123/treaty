@@ -1,50 +1,47 @@
 h1 {
-  text-align: center;
-  font-size: 300%;
-  color: seashell;
+  text-align: center; /* Centers the text horizontally */
+  font-size: 300%; /* Makes the text 3x the default size */
+  color: seashell; /* Sets the text color */
 }
 
 h2 {
-  font-size: 200%;
-  margin-left: 7cm;
-  margin-right: 6cm;
+  font-size: 200%; /* Makes the text 2x the default size */
+  margin-left: 7cm; /* Adds space on the left side */
+  margin-right: 6cm; /* Adds space on the right side */
   color: seashell;
 }
 
 p {
-  font-size: 150%;
-  margin-left: 7cm;
-  margin-right: 6cm;
+  font-size: 150%; /* Makes text 1.5x the default size */
+  margin-left: 7cm; /* Adds space on the left side */
+  margin-right: 6cm; /* Adds space on the right side */
   color: seashell;
 }
 
-span {
-  display: flex;
-  background-color: rgb(48, 48, 50);
-}
-
 body {
-  background-color: rgb(85, 82, 81);
+  background-color: rgb(85, 82, 81); /* Base background color */
   background-image: linear-gradient(
     to right,
-    rgb(144, 139, 136) -100%,
-    rgb(48, 48, 50) 50%,
-    rgb(144, 139, 136) 150%
+    /* Gradient direction from left to right */ rgb(144, 139, 136) -100%,
+    /* Left gradient color */ rgb(48, 48, 50) 50%,
+    /* Center gradient color */ rgb(144, 139, 136) 150%
+      /* Right gradient color */
   );
-  background-repeat: no-repeat;
-  background-attachment: fixed;
+  background-repeat: no-repeat; /* Prevents repeating background */
+  background-attachment: fixed; /* Keeps background fixed when scrolling */
 }
 
 .topnav {
   background-color: #333;
-  overflow: hidden;
+  overflow: hidden; /* Prevents content overflow */
 }
+
 .topnav a {
-  float: left;
+  float: left; /* Aligns links horizontally */
   color: #f2f2f2;
   text-align: center;
   padding: 14px 16px;
-  text-decoration: none;
+  text-decoration: none; /* Removes underline from links */
   font-size: 17px;
 }
 
@@ -76,18 +73,18 @@ body {
   color: #f2f2f2;
   text-align: center;
   padding: 10px;
-  left: 0;
-  bottom: 0;
-  width: 100%;
+  left: 0; /* Aligns footer to left edge */
+  bottom: 0; /* Positions footer at bottom */
+  width: 100%; /* Makes footer full width */
 }
 
 .back-to-top {
-  position: fixed;
+  position: fixed; /* Keeps button fixed on screen */
   bottom: 20px;
   right: 20px;
   background-color: #333;
   color: #f2f2f2;
   padding: 10px;
-  border-radius: 5px;
-  text-decoration: none;
+  border-radius: 5px; /* Rounded corners */
+  text-decoration: none; /* Removes underline */
 }
